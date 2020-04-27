@@ -7,7 +7,7 @@ This is a list of vendors that sell the different parts for these cartridges.
 | Aliexpress | https://www.aliexpress.com/item/33031942515.html |
 | Aliexpress | https://www.aliexpress.com/item/32857902680.html |
 | Aliexpress | https://www.aliexpress.com/item/33012437316.html |
-| Aliexpress | https://www.aliexpress.com/item/4000273282393.html |
+| Aliexpress | https://www.aliexpress.com/item/4000273274965.html |
 
 **C1,C2,C3,C6,C7**
 | Vendor | Link |
