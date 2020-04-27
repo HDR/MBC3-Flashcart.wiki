@@ -14,6 +14,6 @@ This is a list of vendors that sell the different parts for these cartridges.
 |---------|----------------------------------------------------------------------------------------------------------|
 | Arrow | https://www.arrow.com/en/products/cl10b104ko8nnnl/samsung-electro-mechanics |
 | Digikey | https://www.digikey.com/product-detail/en/kemet/C0603C104Z3VACTU/399-1100-1-ND/411375 |
-| Mouser | https://no.mouser.com/ProductDetail/Wurth-Elektronik/885012206020 |
+| Mouser | https://www.mouser.com/ProductDetail/Wurth-Elektronik/885012206020?qs=sGAEpiMZZMs0AnBnWHyRQEGbLOF2VP1ivD1RfS10zjEe%2FCqv5VAAJA== |
 | Aliexpress | https://www.aliexpress.com/item/32371454429.html |
 | Aliexpress | https://www.aliexpress.com/item/32453330752.html |
