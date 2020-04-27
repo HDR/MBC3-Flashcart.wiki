@@ -7,4 +7,13 @@ This is a list of vendors that sell the different parts for these cartridges.
 | Aliexpress | https://www.aliexpress.com/item/33031942515.html |
 | Aliexpress | https://www.aliexpress.com/item/32857902680.html |
 | Aliexpress | https://www.aliexpress.com/item/33012437316.html |
-| Aliexpress | https://www.aliexpress.com/item/4000273282393.htm |
+| Aliexpress | https://www.aliexpress.com/item/4000273282393.html |
+
+**C1,C2,C3,C6,C7**
+| Vendor | Link |
+|---------|----------------------------------------------------------------------------------------------------------|
+| Arrow | https://www.arrow.com/en/products/cl10b104ko8nnnl/samsung-electro-mechanics |
+| Digikey | https://www.digikey.com/product-detail/en/kemet/C0603C104Z3VACTU/399-1100-1-ND/411375 |
+| Mouser | https://no.mouser.com/ProductDetail/Wurth-Elektronik/885012206020 |
+| Aliexpress | https://www.aliexpress.com/item/32371454429.html |
+| Aliexpress | https://www.aliexpress.com/item/32453330752.html |
